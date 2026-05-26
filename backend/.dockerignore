@@ -1,0 +1,11 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+.env
+chatbot.db
+uploads/*
+!uploads/.gitkeep
+.git
+*.md
+.pytest_cache

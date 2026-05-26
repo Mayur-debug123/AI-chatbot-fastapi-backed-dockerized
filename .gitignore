@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.local
+*.pem
+
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Database & uploads (local dev)
+backend/chatbot.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Docker local overrides
+*.log
+
+# Build caches
+node_modules/
+.venv/
